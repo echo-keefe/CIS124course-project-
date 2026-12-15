@@ -1,0 +1,22 @@
+body {
+    font-family:Apple SD Gothic Neo,"Comic Sans MS,sans-serif";
+    font-size:16px;
+    background-color: lightgreen;
+}
+h1{
+    font-size: large;
+    font-family: fantasy;
+    text-align: center;
+    color:rgb(30, 71, 26)
+}
+p{
+    color:rgb(46, 28, 9);
+    text-align: -khtml-left;
+
+}
+section{
+    border-width: medium;
+    border-style: dashed;
+    border-color: rgb(30, 71, 26);
+    color:lightgreen;
+}
