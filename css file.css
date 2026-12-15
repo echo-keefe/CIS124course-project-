@@ -16,6 +16,7 @@ p{
 }
 section{
     border-width: thick;
+    display:flex;
     border-style: dotted;
     border-color: rgb(30, 71, 26);
     color:lightgreen;
