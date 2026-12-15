@@ -1,5 +1,5 @@
 body {
-    font-family:Apple SD Gothic Neo,"Comic Sans MS,sans-serif";
+    font-family:"Comic Sans MS",sans-serif,sans-serif;
     font-size:16px;
     background-color: lightgreen;
 }
@@ -15,8 +15,8 @@ p{
 
 }
 section{
-    border-width: medium;
-    border-style: dashed;
+    border-width: thick;
+    border-style: dotted;
     border-color: rgb(30, 71, 26);
     color:lightgreen;
 }
