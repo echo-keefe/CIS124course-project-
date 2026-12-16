@@ -12,12 +12,14 @@
     <nav></nav>
 </header>
 <main>
-    <h2>how to contact me.</h2>
-        <ul>
-            <li>phone number: </li>
-            <li>email: </li>
-            <li>socal media: </li>
-        </ul>
+    <h2>contact me.</h2>
+    <form action="https://wp.zybooks.com/form-viewer.php" method="POST" id="contactForm">
+        <p><label for="fullName">Full Name:</label> <input type="text" name="fullName" id="fullName" required></p>
+        <p><label for="email">  Email: </label><input type="email" name="email" id="email" required></p>
+        <p><label for="phone"> Phone:</label> <input type="text" name="phone" id="phone" required></p>
+        <p><label for="birthDate"> Birthdate:</label> <input type="date" name="birthDate" id="birthDate" required></p>
+        <p><<input type="submit" value="Submit"></p>
+    </form>
     <p> :D </p>
 </main>
 <footer> copy right info gose here.</footer>

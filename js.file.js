@@ -1,6 +1,19 @@
 let contactform = document.querySelector('#contact-form');
 contactform.addEventListener('submit', (e) => {})
 fuction checkForm(event) {
-    let fullname = contactform.fullName.value
-    if (fullname.length < 5 || fullname.length > 50) {}
-}
+    function checkForm(event) {
+        let fullName = contactForm.fullName.value;
+        if (fullName.length > 5 || fullName.length < 50) {
+            console.log("Name length out of range");
+            event.preventDefault();
+        }
+
+    }
+    function checkForm(event) {
+        let email = contactForm.email.value;
+        if (email.length > 5 || fullName.includes(@)) {
+            console.log("invalid email");
+            event.preventDefault();
+        }
+
+    }
